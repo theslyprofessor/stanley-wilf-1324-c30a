@@ -1,0 +1,33 @@
+{
+  "constant": "C_30a",
+  "description": "Stanley-Wilf limit for Av(1324) upper bound via 8th-moment Holder and symmetric joint L^8 operator",
+  "m": 8,
+  "L": 9,
+  "num_states": 393216,
+  "x": [
+    391,
+    500
+  ],
+  "y": [
+    451,
+    500
+  ],
+  "r0": [
+    4232029,
+    10000000
+  ],
+  "M_hi": [
+    295844797,
+    50000000
+  ],
+  "K_hi": [
+    463323,
+    200000
+  ],
+  "U_cert": [
+    321913,
+    25000
+  ],
+  "bin_file": "cert_c30a_ub.bin.gz",
+  "bin_sha256": "2e1795ee99f2876be3973093afcb00d5cba56bd05a2cc2128248fc40e5ec6390"
+}
